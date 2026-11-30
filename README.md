@@ -1,9 +1,15 @@
 # Arctic: Zephyr 2 - Resurrection K9
 
-Форк скина Kodi [Arctic: Zephyr 2 - Resurrection](https://github.com/DenDyGH/skin.arctic.zephyr.2.resurrection.k9)
+Форк скина Kodi [Arctic: Zephyr 2 - Resurrection](https://github.com/DenDyGH/skin.arctic.zephyr.2.resurrection.mod)
 с полным русским переводом и переработанной информацией о воспроизведении. Делался под
 ТВ-бокс Kinhank K9 с Kodi FEL (Dolby Vision FEL), но работает на любом Kodi: на
 Android-боксах, Windows, Linux. Чего на конкретном железе нет, то просто не показывается.
+
+> **Статус проекта.** Автор перешёл с Android на LibreELEC (мини-ПК с Dolby Vision) и больше
+> не пользуется Android-боксами, в том числе K9. Поддержка Android прекращена: на нём скин
+> больше не проверяется и не дорабатывается, всё, что там работало, остаётся как есть. Раздел
+> Issues закрыт, ответов на обращения не будет. Скин развивается только под то, что стоит у
+> автора дома (Kodi 22 на LibreELEC); лицензия позволяет делать свои форки.
 
 **Основной выпуск - для Kodi 22 (Piers)**: на основе Resurrection 1.1.12 DenDyGH, меню на
 Skin Shortcuts 3. Для **Kodi 21 (Omega)** остаётся прежний выпуск 1.0.36.k9.x (основа
@@ -94,7 +100,7 @@ OSD рядом с кнопкой дорожек).
 |---|---|
 | Всё на главном экране, строка под списком, перевод, настройки | везде |
 | Панель информации: видео, звук, поток, кэш, очереди, память | везде, кроме CoreELEC (там у скина своя панель на полях сборки) |
-| Карточка «Выход HDMI», сверка частоты, температура SoC/GPU | Android-боксы на Amlogic (читается `/sys`); на другом железе карточка не показывается, «Видео» и «Звук» встают на её место |
+| Карточка «Выход HDMI», сверка частоты, температура SoC/GPU | боксы на Amlogic (читается `/sys`; на Android больше не проверяется); на другом железе карточка не показывается, «Видео» и «Звук» встают на её место |
 | FEL / MEL, модуль сборки FEL | Kodi FEL на Amlogic с модулем dvfel; без него слой EL - «не используется» |
 | Мастеринг и MaxCLL/MaxFALL | только если рядом с медиатекой лежит заранее посчитанный `.hdrinfo.json` (инструмент в этот выпуск не входит) - иначе строки скрыты |
 | Виджет «Фильмы Atmos/DTS:X» | считается внешним скриптом с python3; на Android без него не обновляется |
@@ -108,7 +114,7 @@ OSD рядом с кнопкой дорожек).
 - Arctic Zephyr 2 - **jurialmunkey**
 - порт на Kodi 19 Matrix - **pkscout**
 - Arctic Zephyr 2 Resurrection - **heppen**, мод **DenDyGH**
-  ([исходник](https://github.com/DenDyGH/skin.arctic.zephyr.2.resurrection.k9)); основа выпуска
+  ([исходник](https://github.com/DenDyGH/skin.arctic.zephyr.2.resurrection.mod)); основа выпуска
   для Kodi 22 - 1.1.12, для Kodi 21 - сборка 1.0.36-CPM
 - выпуск K9: перевод, панель информации, плашки, раздел «Дополнительно» - **garik128**
   вместе с **Claude** (Anthropic)
@@ -125,6 +131,11 @@ Ember (набор шрифтов «Amazon Ember» исходного 1.1.12 у �
 ---
 
 ## English summary
+
+**Project status:** the author has moved from Android to LibreELEC and no longer uses
+Android boxes (including the K9). Android is no longer supported or tested; the code stays
+as it is. Issues are disabled and there will be no support. Forks are welcome under the
+license below.
 
 A fork of Arctic: Zephyr 2 - Resurrection (DenDyGH) with a complete Russian
 translation, a card-style playback info panel (video, audio, HDMI output, Dolby Vision
